@@ -1,5 +1,11 @@
 Welcome to the CTS2OnFHIR.github.io wiki!
 
+## Coming Events
+
+* FHIR Connectathon: http://wiki.hl7.org/index.php?title=FHIR_Connectathon_14
+  * Clinical Research Track
+  * Terminology Track
+
 ## Useful Links
 
 * FHIR Terminology Services: http://build.fhir.org/terminology-service.html
