@@ -2,7 +2,7 @@
 
 ## EntityDescription
 * Logical Model:https://simplifier.net/DDIonFHIR/EntityEntityDescription/rendered
-* Operations Definition: https://simplifier.net/DDIonFHIR/EntityDescription-query
+* Operation Definition: https://simplifier.net/DDIonFHIR/EntityDescription-query
 
 ## Notes on Transformation
 * Datatype Mappings: string->string, uri->uri, dateTime->dateTime, decimal->decimal, unsignedInt->integer
