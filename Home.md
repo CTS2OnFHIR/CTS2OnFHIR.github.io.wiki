@@ -14,3 +14,4 @@ Welcome to the CTS2OnFHIR.github.io wiki!
 * CTS2 Wiki:http://informatics.mayo.edu/cts2/index.php/Main_Page
 * FHIR Custom Resource: http://wiki.hl7.org/index.php?title=FHIR_Custom_Resources
 * HAPI FHIR API for Profiles and Extensions: http://hapifhir.io/doc_extensions.html
+* i2b2 web client: https://www.i2b2.org/webclient/
