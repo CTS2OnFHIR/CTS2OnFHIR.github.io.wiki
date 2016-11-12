@@ -1,6 +1,7 @@
 
 
 ## Useful Links
+* http://wiki.hl7.org/index.php?title=FHIR_Custom_Resources
 * http://hapifhir.io/doc_custom_structures.html
 * http://hapifhir.io/doc_extensions.html
 * https://groups.google.com/forum/#!searchin/hapi-fhir/structure%7Csort:relevance/hapi-fhir/MMzXkzKJIYc/rCgQagmiEQAJ
