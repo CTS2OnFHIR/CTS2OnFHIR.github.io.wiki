@@ -51,4 +51,16 @@ GROUP BY R.relationship_id, relationship_name, C1.vocabulary_id, V1.vocabulary_n
 ORDER BY R.relationship_id, C1.concept_class_id;
 
 
+G15: Statistic about Concepts, Vocabularies, Classes and Levels
+SELECT voc.vocabulary_id, 
+       r.vocabulary_name, 
+       voc.concept_class_id, 
+       voc.cnt 
+FROM (
+  SELECT vocabulary_id, concept_class_id, COUNT(concept_id) cnt 
+  FROM concept
+  GROUP BY vocabulary_id, concept_class_id
+) voc
+JOIN vocabulary r ON voc.vocabulary_id=r.vocabulary_id
+ORDER BY 1,2,4,3
 ```
