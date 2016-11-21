@@ -17,11 +17,36 @@ join concept c1 ON cr.concept_id_1 = c1.concept_id
 where cr.concept_id_1 != cr.concept_id_2;
 
 
-
+##G14: Statistics about relationships between concepts
 select  c1.domain_id,  cr.relationship_id, c.domain_id, count(cr.relationship_id)
 from concept_relationship cr
 join concept c ON cr.concept_id_2 = c.concept_id
 join concept c1 ON cr.concept_id_1 = c1.concept_id
 where cr.concept_id_1 != cr.concept_id_2
 group by c1.domain_id,  cr.relationship_id, c.domain_id;
+
+SELECT R.relationship_id, 
+       R.relationship_name,
+       C1.vocabulary_id      from_vocabulary_id,
+       V1.vocabulary_name    from_vocabulary_name,
+       C1.concept_class_id      from_concept_class,
+       C2.vocabulary_id      to_vocabulary_id,
+       V2.vocabulary_name    to_vocabulary_name, 
+       C2.concept_class_id      to_concept_class,
+       count(*)              num_records
+FROM   concept_relationship CR,
+       concept              C1,
+       concept              C2,
+       relationship         R,
+       vocabulary           V1,
+       vocabulary           V2
+WHERE  CR.concept_id_1   = C1.concept_id
+  AND  CR.concept_id_2   = C2.concept_id
+  AND  R.relationship_id = CR.relationship_id
+  AND  C1.vocabulary_id  = V1.vocabulary_id
+  AND  C2.vocabulary_id  = V2.vocabulary_id
+GROUP BY R.relationship_id, relationship_name, C1.vocabulary_id, V1.vocabulary_name, C1.concept_class_id, C2.vocabulary_id, V2.vocabulary_name, C2.concept_class_id
+ORDER BY R.relationship_id, C1.concept_class_id;
+
+
 ```
