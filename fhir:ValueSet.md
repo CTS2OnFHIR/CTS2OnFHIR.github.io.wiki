@@ -1,5 +1,5 @@
 
-## an OHDSI value set that includes a standard concept code: 22274
+## An OHDSI value set that includes a standard concept code: 22274
 
 ```xml
 <ValueSet xmlns="http://hl7.org/fhir">
@@ -49,7 +49,7 @@
 ```
 
 
-## an OHDSI value set that includes all concept codes that 22274 is mapped from
+## An OHDSI value set that includes all concept codes that 22274 is mapped from
 
 ```xml
 <ValueSet xmlns="http://hl7.org/fhir">
