@@ -2,217 +2,161 @@
 ## An OHDSI ConceptMap Example
 ```xml
 <ConceptMap xmlns="http://hl7.org/fhir">
-   <id value="22274-mapped-from"/>
-   <sourceUri value="http://ohsdi.org/cdm/ValueSet/22274-standard-concept"/>
-   <targetUri value="http://ohsdi.org/cdm/ValueSet/22274-mapped-from"/>
-   <url value="http://ohsdi.org/cdm/ConceptMap/22274-mapped-from"/>
+   <id value="313217-mapped-from"/>
+   <sourceUri value="http://ohsdi.org/cdm/ValueSet/313217-standard-concept"/>
+   <targetUri value="http://ohsdi.org/cdm/ValueSet/313217-mapped-from"/>
+   <url value="http://ohsdi.org/cdm/ConceptMap/313217-mapped-from"/>
    <version value="ohdsi-cdm-v5"/>
-   <name value="22274-mapped-from"/>
+   <name value="313217-mapped-from"/>
    <status value="active"/>
    <experimental value="true"/>
    <publisher value="Mayo Clinic Standards and Interoperability Program"/>
    <contact>
       <name value="MCSI team"/>
    </contact>
-   <date value="2016-11-22T15:02:10-06:00"/>
-   <description value="This is an OHDSI concept map that includes the mappings between a standard concept 22274 and all concept codes that it is mapped from."/>
+   <date value="2016-11-24T08:14:14-06:00"/>
+   <description value="This is an OHDSI concept map that includes the mappings between a standard concept 313217 and all concept codes that it is mapped from."/>
    <group>
-      <source value="http://ohsdi.org/cdm/ValueSet/22274-standard-concept"/>
+      <source value="http://ohsdi.org/cdm/ValueSet/313217-standard-concept"/>
       <sourceVersion value="ohdsi-cdm-v5"/>
-      <target value="http://ohsdi.org/cdm/ValueSet/22274-mapped-from"/>
+      <target value="http://ohsdi.org/cdm/ValueSet/313217-mapped-from"/>
       <targetVersion value="ohdsi-cdm-v5"/>
       <element>
          <extension url="http://ohsdi.org/cdm/concept/conceptId">
-            <valueString value="22274"/>
+            <valueString value="313217"/>
          </extension>
          <extension url="http://ohsdi.org/cdm/concept/vocabularyId">
             <valueString value="SNOMED"/>
          </extension>
-         <code value="94899001"/>
+         <code value="49436004"/>
          <target>
             <extension url="http://ohsdi.org/cdm/concept/conceptId">
-               <valueString value="44829869"/>
+               <valueString value="44821957"/>
             </extension>
             <extension url="http://ohsdi.org/cdm/concept/vocabularyId">
                <valueString value="ICD9CM"/>
             </extension>
-            <code value="235.6"/>
+            <code value="427.31"/>
             <equivalence value="equivalent"/>
          </target>
       </element>
       <element>
          <extension url="http://ohsdi.org/cdm/concept/conceptId">
-            <valueString value="22274"/>
+            <valueString value="313217"/>
          </extension>
          <extension url="http://ohsdi.org/cdm/concept/vocabularyId">
             <valueString value="SNOMED"/>
          </extension>
-         <code value="94899001"/>
+         <code value="49436004"/>
          <target>
             <extension url="http://ohsdi.org/cdm/concept/conceptId">
-               <valueString value="45476653"/>
+               <valueString value="2617597"/>
+            </extension>
+            <extension url="http://ohsdi.org/cdm/concept/vocabularyId">
+               <valueString value="HCPCS"/>
+            </extension>
+            <code value="G8183"/>
+            <equivalence value="equivalent"/>
+         </target>
+      </element>
+      <element>
+         <extension url="http://ohsdi.org/cdm/concept/conceptId">
+            <valueString value="313217"/>
+         </extension>
+         <extension url="http://ohsdi.org/cdm/concept/vocabularyId">
+            <valueString value="SNOMED"/>
+         </extension>
+         <code value="49436004"/>
+         <target>
+            <extension url="http://ohsdi.org/cdm/concept/conceptId">
+               <valueString value="45500085"/>
             </extension>
             <extension url="http://ohsdi.org/cdm/concept/vocabularyId">
                <valueString value="Read"/>
             </extension>
-            <code value="B906z00"/>
+            <code value="G573000"/>
             <equivalence value="equivalent"/>
          </target>
       </element>
       <element>
          <extension url="http://ohsdi.org/cdm/concept/conceptId">
-            <valueString value="22274"/>
+            <valueString value="313217"/>
          </extension>
          <extension url="http://ohsdi.org/cdm/concept/vocabularyId">
             <valueString value="SNOMED"/>
          </extension>
-         <code value="94899001"/>
+         <code value="49436004"/>
          <target>
             <extension url="http://ohsdi.org/cdm/concept/conceptId">
-               <valueString value="45463194"/>
-            </extension>
-            <extension url="http://ohsdi.org/cdm/concept/vocabularyId">
-               <valueString value="Read"/>
-            </extension>
-            <code value="B906.00"/>
-            <equivalence value="equivalent"/>
-         </target>
-      </element>
-      <element>
-         <extension url="http://ohsdi.org/cdm/concept/conceptId">
-            <valueString value="22274"/>
-         </extension>
-         <extension url="http://ohsdi.org/cdm/concept/vocabularyId">
-            <valueString value="SNOMED"/>
-         </extension>
-         <code value="94899001"/>
-         <target>
-            <extension url="http://ohsdi.org/cdm/concept/conceptId">
-               <valueString value="45547596"/>
-            </extension>
-            <extension url="http://ohsdi.org/cdm/concept/vocabularyId">
-               <valueString value="ICD10"/>
-            </extension>
-            <code value="D38.0"/>
-            <equivalence value="equivalent"/>
-         </target>
-      </element>
-      <element>
-         <extension url="http://ohsdi.org/cdm/concept/conceptId">
-            <valueString value="22274"/>
-         </extension>
-         <extension url="http://ohsdi.org/cdm/concept/vocabularyId">
-            <valueString value="SNOMED"/>
-         </extension>
-         <code value="94899001"/>
-         <target>
-            <extension url="http://ohsdi.org/cdm/concept/conceptId">
-               <valueString value="22274"/>
-            </extension>
-            <extension url="http://ohsdi.org/cdm/concept/vocabularyId">
-               <valueString value="SNOMED"/>
-            </extension>
-            <code value="94899001"/>
-            <equivalence value="equivalent"/>
-         </target>
-      </element>
-      <element>
-         <extension url="http://ohsdi.org/cdm/concept/conceptId">
-            <valueString value="22274"/>
-         </extension>
-         <extension url="http://ohsdi.org/cdm/concept/vocabularyId">
-            <valueString value="SNOMED"/>
-         </extension>
-         <code value="94899001"/>
-         <target>
-            <extension url="http://ohsdi.org/cdm/concept/conceptId">
-               <valueString value="45917689"/>
-            </extension>
-            <extension url="http://ohsdi.org/cdm/concept/vocabularyId">
-               <valueString value="CIEL"/>
-            </extension>
-            <code value="157929"/>
-            <equivalence value="equivalent"/>
-         </target>
-      </element>
-      <element>
-         <extension url="http://ohsdi.org/cdm/concept/conceptId">
-            <valueString value="22274"/>
-         </extension>
-         <extension url="http://ohsdi.org/cdm/concept/vocabularyId">
-            <valueString value="SNOMED"/>
-         </extension>
-         <code value="94899001"/>
-         <target>
-            <extension url="http://ohsdi.org/cdm/concept/conceptId">
-               <valueString value="45940273"/>
-            </extension>
-            <extension url="http://ohsdi.org/cdm/concept/vocabularyId">
-               <valueString value="CIEL"/>
-            </extension>
-            <code value="133268"/>
-            <equivalence value="equivalent"/>
-         </target>
-      </element>
-      <element>
-         <extension url="http://ohsdi.org/cdm/concept/conceptId">
-            <valueString value="22274"/>
-         </extension>
-         <extension url="http://ohsdi.org/cdm/concept/vocabularyId">
-            <valueString value="SNOMED"/>
-         </extension>
-         <code value="94899001"/>
-         <target>
-            <extension url="http://ohsdi.org/cdm/concept/conceptId">
-               <valueString value="40389883"/>
-            </extension>
-            <extension url="http://ohsdi.org/cdm/concept/vocabularyId">
-               <valueString value="SNOMED"/>
-            </extension>
-            <code value="189409001"/>
-            <equivalence value="equivalent"/>
-         </target>
-      </element>
-      <element>
-         <extension url="http://ohsdi.org/cdm/concept/conceptId">
-            <valueString value="22274"/>
-         </extension>
-         <extension url="http://ohsdi.org/cdm/concept/vocabularyId">
-            <valueString value="SNOMED"/>
-         </extension>
-         <code value="94899001"/>
-         <target>
-            <extension url="http://ohsdi.org/cdm/concept/conceptId">
-               <valueString value="4099045"/>
-            </extension>
-            <extension url="http://ohsdi.org/cdm/concept/vocabularyId">
-               <valueString value="SNOMED"/>
-            </extension>
-            <code value="189420001"/>
-            <equivalence value="equivalent"/>
-         </target>
-      </element>
-      <element>
-         <extension url="http://ohsdi.org/cdm/concept/conceptId">
-            <valueString value="22274"/>
-         </extension>
-         <extension url="http://ohsdi.org/cdm/concept/vocabularyId">
-            <valueString value="SNOMED"/>
-         </extension>
-         <code value="94899001"/>
-         <target>
-            <extension url="http://ohsdi.org/cdm/concept/conceptId">
-               <valueString value="35206629"/>
+               <valueString value="45576876"/>
             </extension>
             <extension url="http://ohsdi.org/cdm/concept/vocabularyId">
                <valueString value="ICD10CM"/>
             </extension>
-            <code value="D38.0"/>
+            <code value="I48.91"/>
+            <equivalence value="equivalent"/>
+         </target>
+      </element>
+      <element>
+         <extension url="http://ohsdi.org/cdm/concept/conceptId">
+            <valueString value="313217"/>
+         </extension>
+         <extension url="http://ohsdi.org/cdm/concept/vocabularyId">
+            <valueString value="SNOMED"/>
+         </extension>
+         <code value="49436004"/>
+         <target>
+            <extension url="http://ohsdi.org/cdm/concept/conceptId">
+               <valueString value="45611600"/>
+            </extension>
+            <extension url="http://ohsdi.org/cdm/concept/vocabularyId">
+               <valueString value="MeSH"/>
+            </extension>
+            <code value="D001281"/>
+            <equivalence value="equivalent"/>
+         </target>
+      </element>
+      <element>
+         <extension url="http://ohsdi.org/cdm/concept/conceptId">
+            <valueString value="313217"/>
+         </extension>
+         <extension url="http://ohsdi.org/cdm/concept/vocabularyId">
+            <valueString value="SNOMED"/>
+         </extension>
+         <code value="49436004"/>
+         <target>
+            <extension url="http://ohsdi.org/cdm/concept/conceptId">
+               <valueString value="313217"/>
+            </extension>
+            <extension url="http://ohsdi.org/cdm/concept/vocabularyId">
+               <valueString value="SNOMED"/>
+            </extension>
+            <code value="49436004"/>
+            <equivalence value="equivalent"/>
+         </target>
+      </element>
+      <element>
+         <extension url="http://ohsdi.org/cdm/concept/conceptId">
+            <valueString value="313217"/>
+         </extension>
+         <extension url="http://ohsdi.org/cdm/concept/vocabularyId">
+            <valueString value="SNOMED"/>
+         </extension>
+         <code value="49436004"/>
+         <target>
+            <extension url="http://ohsdi.org/cdm/concept/conceptId">
+               <valueString value="45951191"/>
+            </extension>
+            <extension url="http://ohsdi.org/cdm/concept/vocabularyId">
+               <valueString value="CIEL"/>
+            </extension>
+            <code value="148203"/>
             <equivalence value="equivalent"/>
          </target>
       </element>
    </group>
 </ConceptMap>
+
 
 
 ```
