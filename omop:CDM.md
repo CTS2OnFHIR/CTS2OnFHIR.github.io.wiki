@@ -1,13 +1,12 @@
 ## mapping example
 
->concept_id";"concept_name";"domain_id";"vocabulary_id";"concept_class_id";"standard_concept";"concept_code";"valid_start_date";"valid_end_date";"invalid_reason"
->44821957;"Atrial fibrillation";"Condition";"ICD9CM";"5-dig billing code";"";"427.31";"1970-01-01";"2099-12-31";""
->2617597;"Patient with heart failure and atrial fibrillation documented to be on warfarin therapy";"Observation";"HCPCS";"HCPCS";"";"G8183";"1970-01-01";"2014-11-11";"D"
->45500085;"Atrial fibrillation";"Condition";"Read";"Read";"";"G573000";"1970-01-01";"2099-12-31";""
->45576876;"Unspecified atrial fibrillation";"Condition";"ICD10CM";"5-char billing code";"";"I48.91";"2006-12-30";"2099-12-31";""
->45611600;"Atrial Fibrillation";"Condition";"MeSH";"Main Heading";"";"D001281";"1970-01-01";"2099-12-31";""
->313217;"Atrial fibrillation";"Condition";"SNOMED";"Clinical Finding";"S";"49436004";"1970-01-01";"2099-12-31";""
->45951191;"Atrial Fibrillation";"Condition";"CIEL";"Diagnosis";"";"148203";"2007-11-03";"2099-12-31";""
+concept_id";"concept_name";"domain_id";"vocabulary_id";"concept_class_id";"standard_concept";"concept_code";"valid_start_date";"valid_end_date";"invalid_reason"44821957;"Atrial fibrillation";"Condition";"ICD9CM";"5-dig billing code";"";"427.31";"1970-01-01";"2099-12-31";""
+2617597;"Patient with heart failure and atrial fibrillation documented to be on warfarin therapy";"Observation";"HCPCS";"HCPCS";"";"G8183";"1970-01-01";"2014-11-11";"D"
+45500085;"Atrial fibrillation";"Condition";"Read";"Read";"";"G573000";"1970-01-01";"2099-12-31";""
+45576876;"Unspecified atrial fibrillation";"Condition";"ICD10CM";"5-char billing code";"";"I48.91";"2006-12-30";"2099-12-31";""
+45611600;"Atrial Fibrillation";"Condition";"MeSH";"Main Heading";"";"D001281";"1970-01-01";"2099-12-31";""
+313217;"Atrial fibrillation";"Condition";"SNOMED";"Clinical Finding";"S";"49436004";"1970-01-01";"2099-12-31";""
+45951191;"Atrial Fibrillation";"Condition";"CIEL";"Diagnosis";"";"148203";"2007-11-03";"2099-12-31";""
 
 
 ## OMOP Vocabulary CDM
