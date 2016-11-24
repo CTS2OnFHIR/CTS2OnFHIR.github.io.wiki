@@ -63,4 +63,12 @@ FROM (
 ) voc
 JOIN vocabulary r ON voc.vocabulary_id=r.vocabulary_id
 ORDER BY 1,2,4,3
+
+
+SELECT c2.*
+FROM concept_relationship cr
+JOIN Concept c1 ON c1.concept_id = cr.concept_id_1
+JOIN Concept c2 ON c2.concept_id = cr.concept_id_2
+WHERE concept_id_1 = '313217' AND relationship_id = 'Mapped from'
+LIMIT 1000;
 ```
